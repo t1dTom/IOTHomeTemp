@@ -1,0 +1,14 @@
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/bin/Debug/net8.0/HomeTemp
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/bin/Debug/net8.0/HomeTemp.deps.json
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/bin/Debug/net8.0/HomeTemp.runtimeconfig.json
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/bin/Debug/net8.0/HomeTemp.dll
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/bin/Debug/net8.0/HomeTemp.pdb
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/HomeTemp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/HomeTemp.AssemblyInfoInputs.cache
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/HomeTemp.AssemblyInfo.cs
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/HomeTemp.csproj.CoreCompileInputs.cache
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/HomeTemp.dll
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/refint/HomeTemp.dll
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/HomeTemp.pdb
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/HomeTemp.genruntimeconfig.cache
+/Users/t1dtom/Documents/vsc/cs/APIExample/HomeTemp/obj/Debug/net8.0/ref/HomeTemp.dll
