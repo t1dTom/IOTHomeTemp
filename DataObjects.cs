@@ -7,6 +7,24 @@ namespace HomeTemp.DataObjects
         public int expires_in { get; set; }
     }
 
+    public class ThingResponse
+    {
+        public DateTime created_at { get; set; }
+        public string? device_fqbn { get; set; }
+        public string? device_id { get; set; }
+        public string? device_name { get; set; }
+        public string? device_type { get; set; }
+        public string? href { get; set; }
+        public string? id { get; set; }
+        public string? name { get; set; }
+        public int properties_count { get; set; }
+        public string? sketch_id { get; set; }
+        public string? timezone { get; set; }
+        public DateTime updated_at { get; set; }
+        public string? user_id { get; set; }
+        public bool webhook_active { get; set; }
+    }
+
     public class PropertyResponse
     {
         public DateTime created_at { get; set; }
@@ -26,5 +44,15 @@ namespace HomeTemp.DataObjects
         public DateTime updated_at { get; set; }
         public DateTime value_updated_at { get; set; }
         public string? variable_name { get; set; }
+    }
+
+
+    public class ThingInfo
+    {
+        public string? thingName { get; set; }
+        public string? thingHref { get; set; }
+        public string? thingid { get; set; }
+
+
     }
 }
