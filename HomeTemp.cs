@@ -7,9 +7,11 @@
 //
 // Modification Log
 //
-// Date:        mm/dd/yyyy
-// Description: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-//              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+// Date:        08/12/2025
+// Description: Added new method ListThings to get a list
+//              of things from the Arduino Cloud.  This list
+//              will be used to replace the hard coding of 
+//              the thing ID in the URL.
 //
 
 using System.Text.Json;
