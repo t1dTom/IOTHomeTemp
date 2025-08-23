@@ -40,7 +40,7 @@ namespace HomeTemp
                 {
                     switch (thing.name)
                     {
-                        case "HomeTemperature":
+                        case "t1dWeather":
 
                             ti.thingName = thing.name;
                             ti.thingHref = thing.href + "/properties";
