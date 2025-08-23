@@ -2,3 +2,4 @@ Security.cs
 bin/
 obj/
 .DS_Store
+.gitignore
